@@ -1,5 +1,5 @@
 #!/usr/bin/env python
-"""Django's command-line utility for administrative tasks."""
+# Мой комментарий для работы с Git bush
 import os
 import sys
 
